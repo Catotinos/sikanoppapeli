@@ -1,0 +1,48 @@
+        <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">   
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sikanoppapeli</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div>
+        <h1 id="voitto"></h1>
+        <p id="voittoteksti"></p>
+    </div>
+    <div class="kohta">
+        <label id="pelaajalabel" for="pelaaja">Syötä pelaaja:</label>
+            <input type="text" id="pelaaja" name="pelaaja">
+            <input type="button" id="pelaajalisays" value="Lisää" style="font-size:1em;">
+    </div>
+    <div class="kohta">
+        <label id="pistelabel" for="pisteet">Syötä maksimipisteet:</label>
+            <input type="text" id="pisteet" name="pisteet">
+    </div>
+    <div class="kohta">
+        <input type="radio" id="yksnoppa" name="nopat" value="yksi">
+            <label for="yksnoppa">Yhdellä nopalla</label>
+        <input type="radio" id="kaksinoppaa" name="nopat" value="kaksi">
+            <label for="kaksinoppaa">Kahdella nopalla</label>
+    </div>    
+    <div class="kohta">
+        <input type="button" id="pelinaloitus" value="Aloita" style="font-size:1em;">
+    </div>
+    <div class="peli">
+        <h1 id="pelaajanimi"></h1>
+        <input type="button" id="heitanoppaa" value="Heitä" style="font-size:1em;">
+        <input type="button" id="lopeta" value="Lopeta" style="font-size:1em;">
+    </div>
+    <div class="peli">
+        <h2 id="luku"></h2>
+    </div>
+    <div>
+        <ul id="itemList" class="item-list">
+        </ul>
+    </div>
+    
+    <script src="main.js"></script>
+</body>
+</html>     
